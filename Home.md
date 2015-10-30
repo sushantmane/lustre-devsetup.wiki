@@ -5,7 +5,7 @@
 
 ***
 
-### [Kdump on CentOS6](https://github.com/sushantmane/centos-tune/wiki/Kdump-on-Centos6)
+### [How to run script in the current shell which will affect environment?](https://github.com/sushantmane/centos-tune/wiki/How-to-run-script-in-the-current-shell-which-will-affect-environment%3F)
 
 ***
 
