@@ -1,1 +1,1 @@
-Welcome to the centos-tune wiki!
+[Kdump on CentOS6](https://github.com/sushantmane/centos-tune/wiki/Kdump-on-Centos6)
