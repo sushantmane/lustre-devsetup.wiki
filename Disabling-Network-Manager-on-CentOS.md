@@ -1,5 +1,4 @@
-Disabling Network Manager on CentOS
-===================================
+
 
 #### Verify Network Manager is currently enabled using the chkconfig command.
 
