@@ -9,6 +9,6 @@
 
 ***
 
-### [Kdump on CentOS6](https://github.com/sushantmane/centos-tune/wiki/Kdump-on-Centos6)
+### [Create and apply patch wit git]https://github.com/sushantmane/centos-tune/wiki/Create-and-apply-patch-wit-git)
 
 ***
