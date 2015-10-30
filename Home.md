@@ -12,3 +12,9 @@
 ### [Create and apply patch with git] (https://github.com/sushantmane/centos-tune/wiki/Create-and-apply-patch-wit-git)
 
 ***
+
+
+### [Disabling Network Manager on CentOS] (https://github.com/sushantmane/tune-my-system/wiki/Disabling-Network-Manager-on-CentOS)
+
+
+***
