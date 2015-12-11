@@ -9,7 +9,7 @@
 
 ***
 
-### [Create and apply patch with git] (hhttps://github.com/sushantmane/tune-my-system/wiki/Create-and-apply-patch-with-git)
+### [Create and apply patch with git] (https://github.com/sushantmane/tune-my-system/wiki/Create-and-apply-patch-with-git)
 
 ***
 
